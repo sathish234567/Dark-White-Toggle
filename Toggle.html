@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toogle Dark/Light </title>
+    <style>
+        :root {
+            --bg: #fff;
+            --text: #111;
+        }
+
+        .dark {
+            --bg: #111;
+            --text: #fff;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            transition: 0.3s;
+        }
+
+        button {
+            background: var(--text);
+            color: var(--bg);
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Theme Switcher</h1>
+    <button id="toggle">Switch Theme</button>
+    <script>
+        const btn = document.getElementById('toggle');
+        btn.onclick = () => document.body.classList.toggle('dark')
+    </script>
+</body>
+
+</html>
